@@ -16,6 +16,8 @@ We need to protect the application because the rights to those recipes are priva
 
 Once the site is protected, we'll want to give it a minimum of styling to at least be able to change pages through a menu and access the recipes we had on mobile as soon as possible.
 
+We'll guide ourselves on https://www.railstutorial.org/book/filling_in_the_layout to get a general idea on the workflow to create beautiful rails app.
+
 ### Header/Footer
 
 ### Menu

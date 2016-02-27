@@ -52,6 +52,19 @@ Change directions column to preparations
 
 ### Recipe List Pagination
 
+### Recipe category
+
+It would also be appropriate to categorize the recipes. The following categories should be created:
+
+* Breakfast
+* Snack
+* Shake
+* Appetizer
+* Entrée
+* Dessert
+* Side Dish
+* Condiments
+
 ## Search Engine
 
 For now we won't have a lot of recipes, but when the list gets bigger, we'll want to have a complete search engine to find the recipe we want.
